@@ -87,6 +87,10 @@ Cuma `INKS.apk` yang keluar dari repo privat ke sini. Kodenya tetap di dalam.
 
 <br>
 
+<div align="center">
+<img src="assets/jalan.svg" alt="Jalan cerita update INKS lima langkah" width="100%">
+</div>
+
 1. **Cek versi.** INKS bandingin versi yang kepasang di HP sama versi minimal yang dibutuhin.
 2. **Ambil rilis.** INKS nanya ke GitHub rilis terbaru dari repo ini.
 3. **Unduh APK.** Kalau ada yang lebih baru, `INKS.apk` diunduh dari halaman rilis. Kalau terputus, unduhan nyambung lagi dari byte terakhir.
