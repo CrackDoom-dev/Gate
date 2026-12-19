@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Handshake antara aplikasi INKS dan repo Gate untuk mengambil update APK">
+  <title>Gate - handshake update APK INKS</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06352F"/>
+      <stop offset="1" stop-color="#0E7A5F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#25D366" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#25D366"/>
+      <stop offset="1" stop-color="#25D366" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .pkt{animation:go 3s ease-in-out infinite}
+    .back{animation:come 3s ease-in-out infinite}
+    .pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:450px 140px}
+    @keyframes go{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(150px);opacity:0}}
+    @keyframes come{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(-150px);opacity:0}}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+    @media (prefers-reduced-motion:reduce){.pkt,.back,.pulse{animation:none;opacity:1}}
+  </style>
+  <rect width="900" height="280" rx="24" fill="url(#bg)"/>
+  <circle cx="60" cy="40" r="90" fill="#25D366" opacity="0.08"/>
+  <circle cx="860" cy="250" r="110" fill="#25D366" opacity="0.08"/>
+
+  <g transform="translate(110 55)">
+    <rect x="0" y="0" width="110" height="190" rx="18" fill="#0B1014" stroke="#25D366" stroke-width="4"/>
+    <rect x="40" y="10" width="30" height="6" rx="3" fill="#2A363D"/>
+    <rect x="14" y="30" width="82" height="130" rx="10" fill="#1C2329"/>
+    <path d="M55 52c-17 0-30 11-30 26 0 8 4 15 10 20l-3 12 14-6c3 1 6 1 9 1 17 0 30-11 30-27S72 52 55 52z" fill="#FFFFFF"/>
+    <path d="M55 64c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z" fill="#25D366"/>
+    <rect x="52" y="80" width="6" height="14" rx="3" fill="#075E54"/>
+    <text class="t" x="55" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#E9EDEF">INKS</text>
+  </g>
+
+  <g transform="translate(680 55)">
+    <rect x="0" y="0" width="110" height="190" rx="18" fill="#0B1014" stroke="#25D366" stroke-width="4"/>
+    <path d="M26 118h58l8 14H18z" fill="#1C2329"/>
+    <rect x="22" y="60" width="66" height="58" rx="8" fill="#25D366"/>
+    <path d="M22 78h66" stroke="#06352F" stroke-width="4"/>
+    <path d="M55 60v18" stroke="#06352F" stroke-width="4"/>
+    <text class="t" x="55" y="104" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">APK</text>
+    <rect x="22" y="136" width="66" height="8" rx="4" fill="#2A363D"/>
+    <text class="t" x="55" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#E9EDEF">GATE</text>
+  </g>
+
+  <rect x="240" y="138" width="420" height="4" rx="2" fill="url(#line)" opacity="0.7"/>
+  <g class="pkt"><rect x="300" y="118" width="34" height="24" rx="5" fill="#E9EDEF"/><text class="t" x="317" y="135" text-anchor="middle" font-size="10" font-weight="800" fill="#06352F">cek</text></g>
+  <g class="back"><rect x="566" y="144" width="40" height="24" rx="5" fill="#25D366"/><text class="t" x="586" y="161" text-anchor="middle" font-size="10" font-weight="800" fill="#06352F">v.baru</text></g>
+
+  <g class="pulse">
+    <circle cx="450" cy="140" r="36" fill="#0B1014" stroke="#25D366" stroke-width="4"/>
+    <path d="M433 141l12 12 23-25" fill="none" stroke="#25D366" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text class="t" x="450" y="38" text-anchor="middle" font-size="30" font-weight="800" fill="#FFFFFF">Gate · Handshake Update APK</text>
+  <text class="t" x="450" y="66" text-anchor="middle" font-size="15" fill="#B6F2D0">Jembatan kecil biar INKS bisa cek ada versi baru atau nggak</text>
+  <text class="t" x="450" y="262" text-anchor="middle" font-size="14" fill="#B6F2D0">Cuma urusan update, chat tetap aman</text>
+</svg>

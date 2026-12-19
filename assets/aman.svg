@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Repo ini cuma gerbang, kode asli ada di repo privat dan tidak ada data pengguna di sini">
+  <title>Repo ini cuma gerbang</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E7A5F"/><stop offset="1" stop-color="#06352F"/></linearGradient></defs>
+  <style>
+    .t{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .lock{animation:bob 3s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @media (prefers-reduced-motion:reduce){.lock{animation:none}}
+  </style>
+  <rect width="900" height="170" rx="20" fill="url(#g)"/>
+  <g class="lock">
+    <rect x="70" y="72" width="84" height="64" rx="12" fill="#25D366"/>
+    <path d="M88 72V58a24 24 0 0 1 48 0v14" fill="none" stroke="#E9EDEF" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="112" cy="101" r="8" fill="#06352F"/><rect x="109" y="104" width="6" height="16" rx="3" fill="#06352F"/>
+  </g>
+  <g class="t">
+    <text x="190" y="62" font-size="26" font-weight="800" fill="#FFFFFF">Repo ini cuma gerbangnya INKS</text>
+    <text x="190" y="94" font-size="15" fill="#B6F2D0">Kode asli INKS ada di repo privat. Di sini cuma ada rilis APK.</text>
+    <text x="190" y="120" font-size="15" fill="#B6F2D0">Nggak ada data chat, nomor, atau akun pengguna yang disimpan.</text>
+  </g>
+</svg>

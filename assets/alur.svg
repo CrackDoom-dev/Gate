@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Alur update: cek versi, ambil rilis terbaru, unduh INKS.apk, pasang lalu buka lagi">
+  <title>Alur update APK INKS lewat Gate</title>
+  <style>
+    .t{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+    .dot{animation:blink 4s infinite;opacity:.25}
+    .d2{animation-delay:1s}.d3{animation-delay:2s}.d4{animation-delay:3s}
+    @keyframes blink{0%,22%{opacity:1}30%,100%{opacity:.25}}
+    @media (prefers-reduced-motion:reduce){.dot{animation:none;opacity:1}}
+  </style>
+  <rect width="900" height="200" rx="20" fill="#0B1014"/>
+  <g stroke="#2A363D" stroke-width="3" stroke-dasharray="6 6"><path d="M200 90H260"/><path d="M420 90H480"/><path d="M640 90H700"/></g>
+  <g class="t" text-anchor="middle">
+    <g class="dot"><circle cx="130" cy="90" r="56" fill="#1C2329" stroke="#25D366" stroke-width="3"/><text x="130" y="84" font-size="30" font-weight="800" fill="#25D366">1</text><text x="130" y="108" font-size="13" fill="#E9EDEF">Cek versi</text></g>
+    <g class="dot d2"><circle cx="340" cy="90" r="56" fill="#1C2329" stroke="#25D366" stroke-width="3"/><text x="340" y="84" font-size="30" font-weight="800" fill="#25D366">2</text><text x="340" y="108" font-size="13" fill="#E9EDEF">Ambil rilis</text></g>
+    <g class="dot d3"><circle cx="560" cy="90" r="56" fill="#1C2329" stroke="#25D366" stroke-width="3"/><text x="560" y="84" font-size="30" font-weight="800" fill="#25D366">3</text><text x="560" y="108" font-size="13" fill="#E9EDEF">Unduh APK</text></g>
+    <g class="dot d4"><circle cx="770" cy="90" r="56" fill="#1C2329" stroke="#25D366" stroke-width="3"/><text x="770" y="84" font-size="30" font-weight="800" fill="#25D366">4</text><text x="770" y="108" font-size="13" fill="#E9EDEF">Pasang</text></g>
+    <text x="130" y="176" font-size="12" fill="#AEBAC1">versi di HP vs minimal</text>
+    <text x="340" y="176" font-size="12" fill="#AEBAC1">rilis terbaru repo ini</text>
+    <text x="560" y="176" font-size="12" fill="#AEBAC1">file INKS.apk</text>
+    <text x="770" y="176" font-size="12" fill="#AEBAC1">terus buka lagi INKS</text>
+  </g>
+</svg>
