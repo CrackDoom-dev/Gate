@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Kenalan sama INKS, aplikasi chat di server sendiri dengan enam fitur utama">
+<title>Kenalan sama INKS</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06352F"/><stop offset="1" stop-color="#0E7A5F"/></linearGradient></defs>
+<style>.h{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.k{opacity:0;animation:hl 12s infinite}.k2{animation-delay:2s}.k3{animation-delay:4s}.k4{animation-delay:6s}.k5{animation-delay:8s}.k6{animation-delay:10s}@keyframes hl{0%{opacity:0}3%{opacity:1}16%{opacity:1}18%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.k{animation:none}.k1{opacity:1}}</style>
+<rect width="900" height="250" rx="22" fill="url(#bg)"/>
+<text class="h" x="450" y="46" text-anchor="middle" font-size="30" font-weight="800" fill="#FFFFFF">Kenalan sama INKS</text>
+<text class="h" x="450" y="76" text-anchor="middle" font-size="15" fill="#B6F2D0">Aplikasi chat di server sendiri, buat yang butuh privasi tinggi</text>
+<rect x="40" y="104" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k1" x="40" y="104" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="170" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Chat end to end</text>
+<text class="h k k1" x="170" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Chat end to end</text>
+<rect x="316" y="104" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k2" x="316" y="104" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="446" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Panggilan SFU</text>
+<text class="h k k2" x="446" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Panggilan SFU</text>
+<rect x="592" y="104" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k3" x="592" y="104" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="722" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Share layar</text>
+<text class="h k k3" x="722" y="133" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Share layar</text>
+<rect x="40" y="162" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k4" x="40" y="162" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="170" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Status 24 jam</text>
+<text class="h k k4" x="170" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Status 24 jam</text>
+<rect x="316" y="162" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k5" x="316" y="162" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="446" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Server sendiri</text>
+<text class="h k k5" x="446" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Server sendiri</text>
+<rect x="592" y="162" width="260" height="46" rx="23" fill="#0B1014" stroke="#2A363D" stroke-width="2"/>
+<rect class="k k6" x="592" y="162" width="260" height="46" rx="23" fill="#25D366"/>
+<text class="h" x="722" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#E9EDEF">Update lewat Gate</text>
+<text class="h k k6" x="722" y="191" text-anchor="middle" font-size="16" font-weight="800" fill="#06352F">Update lewat Gate</text>
+<text class="h" x="450" y="236" text-anchor="middle" font-size="14" fill="#B6F2D0">Kode ada di repo privat, rilis APK ada di sini</text>
+</svg>

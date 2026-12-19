@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="Empat error yang sering muncul saat update INKS beserta cara mengatasinya dan jeda coba lagi">
+<title>Kalau ada error saat update INKS</title>
+<style>.h{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.c{opacity:0;animation:cyc 16s infinite}.c2{animation-delay:4s}.c3{animation-delay:8s}.c4{animation-delay:12s}@keyframes cyc{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}.bar{transform-origin:bottom;animation:grow 2.4s ease-out both}@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){.c{animation:none}.c1{opacity:1}.bar{animation:none}}</style>
+<rect width="900" height="310" rx="22" fill="#0B1014"/>
+<text class="h" x="40" y="42" font-size="24" font-weight="800" fill="#F87171">Kalau lagi error, tenang</text>
+<text class="h" x="860" y="42" text-anchor="end" font-size="13" fill="#AEBAC1">ganti otomatis tiap 4 detik</text>
+<rect x="40" y="62" width="820" height="150" rx="14" fill="#1C2329"/>
+<g class="c c1 h"><rect x="40" y="62" width="8" height="150" rx="4" fill="#F87171"/><text x="70" y="98" font-size="22" font-weight="800" fill="#FFFFFF">Tidak bisa mengambil rilis terbaru</text><text x="70" y="132" font-size="15" fill="#FBBF24">Penyebab  Internet mati, belum ada rilis, atau GitHub lagi sibuk.</text><text x="70" y="160" font-size="15" fill="#E9EDEF">Cara 1  Buka halaman Releases di browser HP. Kalau kebuka, GitHub aman.</text><text x="70" y="186" font-size="15" fill="#E9EDEF">Cara 2  Tunggu hitungan mundur Coba lagi, itu normal.</text></g>
+<g class="c c2 h"><rect x="40" y="62" width="8" height="150" rx="4" fill="#F87171"/><text x="70" y="98" font-size="22" font-weight="800" fill="#FFFFFF">Berkas unduhan rusak atau tidak valid</text><text x="70" y="132" font-size="15" fill="#FBBF24">Penyebab  Ukuran, sha256, atau nama paket APK tidak cocok.</text><text x="70" y="160" font-size="15" fill="#E9EDEF">Cara 1  Tekan Coba lagi, file diunduh ulang dari awal.</text><text x="70" y="186" font-size="15" fill="#E9EDEF">Cara 2  Unduhan yang terhenti bisa Lanjutkan dari byte terakhir.</text></g>
+<g class="c c3 h"><rect x="40" y="62" width="8" height="150" rx="4" fill="#F87171"/><text x="70" y="98" font-size="22" font-weight="800" fill="#FFFFFF">Tombol Pasang tidak membuka installer</text><text x="70" y="132" font-size="15" fill="#FBBF24">Penyebab  Android belum mengizinkan pasang dari sumber ini.</text><text x="70" y="160" font-size="15" fill="#E9EDEF">Cara 1  Izinkan untuk INKS di pengaturan yang terbuka.</text><text x="70" y="186" font-size="15" fill="#E9EDEF">Cara 2  Balik ke INKS lalu tekan Pasang lagi.</text></g>
+<g class="c c4 h"><rect x="40" y="62" width="8" height="150" rx="4" fill="#F87171"/><text x="70" y="98" font-size="22" font-weight="800" fill="#FFFFFF">APK lama tidak mau update</text><text x="70" y="132" font-size="15" fill="#FBBF24">Penyebab  Build lama masih menunjuk ke alamat update yang lama.</text><text x="70" y="160" font-size="15" fill="#E9EDEF">Cara 1  Unduh INKS.apk manual dari Releases lalu pasang sekali.</text><text x="70" y="186" font-size="15" fill="#E9EDEF">Cara 2  Setelah itu update berikutnya jalan otomatis.</text></g>
+<text class="h" x="40" y="244" font-size="14" font-weight="700" fill="#B6F2D0">Jeda tombol Coba lagi makin lama kalau gagal berkali kali</text>
+<rect class="bar" style="animation-delay:0.0s" x="640" y="276" width="38" height="14" rx="6" fill="#25D366"/>
+<text class="h" x="659" y="270" text-anchor="middle" font-size="12" font-weight="800" fill="#E9EDEF">1 mnt</text>
+<rect class="bar" style="animation-delay:0.3s" x="684" y="268" width="38" height="22" rx="6" fill="#25D366"/>
+<text class="h" x="703" y="262" text-anchor="middle" font-size="12" font-weight="800" fill="#E9EDEF">2 mnt</text>
+<rect class="bar" style="animation-delay:0.6s" x="728" y="258" width="38" height="32" rx="6" fill="#25D366"/>
+<text class="h" x="747" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#E9EDEF">4 mnt</text>
+<rect class="bar" style="animation-delay:0.9s" x="772" y="248" width="38" height="42" rx="6" fill="#25D366"/>
+<text class="h" x="791" y="242" text-anchor="middle" font-size="12" font-weight="800" fill="#E9EDEF">8 mnt</text>
+<rect class="bar" style="animation-delay:1.2s" x="816" y="234" width="38" height="56" rx="6" fill="#25D366"/>
+<text class="h" x="835" y="228" text-anchor="middle" font-size="12" font-weight="800" fill="#E9EDEF">15 mnt</text>
+<text class="h" x="40" y="268" font-size="13" fill="#AEBAC1">Mentok 15 menit dan tersimpan, jadi tutup lalu buka app tidak mengulang hitungan.</text>
+<text class="h" x="40" y="290" font-size="13" fill="#AEBAC1">Jedanya sengaja biar tidak nyepam GitHub.</text>
+</svg>
