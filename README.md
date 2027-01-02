@@ -1,4 +1,9 @@
 > [!CAUTION]
+> **Ifunc**\
+> **Insert Fix, Unleash New Catastrophe**
+>
+> Niatnya benerin satu bug. Yang lahir malah bug baru. Nama ini buat semua developer yang pernah stres gara-gara itu.
+>
 > Woi. Baca dulu sebelum comot.
 >
 > Repo Gate ini berlisensi proprietary. Semua hak dilindungi.
